@@ -39,3 +39,4 @@ icon: flower-tulip
 * [SparkNJU](https://github.com/SparkNJU)
 * Xagoras
 * [549w](https://github.com/549w)
+* [szc12888](https://github.com/szc12888)
